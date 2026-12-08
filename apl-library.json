@@ -1,0 +1,20 @@
+{
+  "name": "agentintent",
+  "package": "agentintent",
+  "version": "1.0.0",
+  "title": "مكتبة agentintent — مكتبة agentintent للغة APL للغة APL",
+  "description": "مكتبة agentintent للغة APL. كلمات عربية للغة APL تلف حزمة agentintent.",
+  "entry": "agentintent_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "agentintent"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "agentintent"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-agentintent"
+}
