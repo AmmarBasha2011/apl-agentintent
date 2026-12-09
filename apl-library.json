@@ -3,7 +3,7 @@
  "package": "agentintent",
  "version": "1.0.0",
  "title": "مكتبة agentintent للغة APL",
- "description": "مكتبة agentintent للغة APL. كلمات عربية للغة APL تلف حزمة agentintent.",
+ "description": "التحقق من نوايا وكلاء الذكاء الاصطناعي بأسماء عربية: تسجيل الأفعال ونتائجها وتبادلها.",
  "entry": "agentintent_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
